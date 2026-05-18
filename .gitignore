@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env.local
+.env.production
+dist
+build
+coverage
+logs
+*.log
+npm-debug.log*
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
